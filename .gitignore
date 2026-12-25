@@ -1,0 +1,47 @@
+# Python environments and caches
+.venv/
+.venv-*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Runtime logs and local exports
+*.log
+*.sqlite
+*.db
+*.tmp
+
+# Generated bulk data; keep small processed summaries under version control when useful
+# Raw workbooks and generated time-series files may contain private or very large data.
+data/raw/*.xlsx
+data/raw/*.xls
+processed/cleaned/*.csv
+processed/master/master_dataset.csv
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local-only files
+.env
+.env.*
+!.env.example
+*.db
+*.sqlite*
+*.log
+.venv/
+__pycache__/
+node_modules/
+.next/
+dist/
+.pio/

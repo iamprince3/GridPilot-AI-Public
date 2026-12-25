@@ -1,0 +1,9 @@
+# GridPilot AI runtime and test dependencies.
+# Supported Python: 3.12 <= Python < 3.15
+streamlit==1.64.0
+pyarrow==25.0.1
+pandas==3.0.6
+numpy==2.5.3
+plotly==7.1.0
+openpyxl==3.1.5
+pytest==8.4.2
