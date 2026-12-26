@@ -28,6 +28,8 @@ These are intended entry points. Local verification for this preview: **3 passed
 
 ## Evidence and reproducibility
 
+[Actual local public-source landing screenshot](docs/showcase/screenshots/README.md) (no private data; landing render only).
+
 The original review recorded limited test outcomes; those are historical evidence, not re-execution. The new public source edition omits historical property/financial dashboard captures and the data-derived reconciliation figure because source redistribution rights were not established.
 
 ## Limitations
