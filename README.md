@@ -45,3 +45,10 @@ Portfolio project: Prince Kumar.
 The original historical repository remains private. This clean source snapshot preserves the original dashboard, ingestion, calculations and optimization implementation and the original conceptual workflow diagrams. Private historical datasets, property/financial aggregates and data-derived screenshots are not distributed. The previous limited test record is retained with its limitations; no current runtime or data-specific result is claimed. Use manual inputs or a separately authorized sample dataset.
 
 [MIT License](LICENSE) · [Rights and dataset scope](LICENSE-SCOPE.md)
+
+## Professional engineering documentation
+
+- [Technical report (PDF)](docs/Professional_Report.pdf) — 7 pages, project architecture, process flow, demonstrated scope and validation boundaries.
+- [Professional presentation (PowerPoint)](docs/Professional_Presentation.pptx) — 8 editable slides with standard fade transitions.
+
+Public-source missing-data preview only; no private property records or live telemetry.
