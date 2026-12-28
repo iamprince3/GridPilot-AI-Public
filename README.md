@@ -8,6 +8,14 @@
 
 Compare building demand, solar production, battery behavior and EV charging in one local workspace.
 
+## Actual screenshot evidence
+
+Genuine screenshot of the restored public-source app opening locally without private data. Demo dataset unavailable in the captured view; the screenshot demonstrates the landing screen only, not optimization, data ingestion or live telemetry.
+
+[![Actual local public-source landing — genuine screenshot](docs/showcase/screenshots/public-preview-local.png)](docs/showcase/screenshots/public-preview-local.png)
+
+*No private data; no fresh data-dependent run claimed.*
+
 ## What is implemented
 
 The code separates ingestion, energy calculations and optimization from the dashboard. The ingestion pipeline validates user-supplied and independently approved records; no private source records are distributed.
