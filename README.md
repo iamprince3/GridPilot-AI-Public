@@ -52,3 +52,11 @@ The original historical repository remains private. This clean source snapshot p
 - [Professional presentation (PowerPoint)](docs/Professional_Presentation.pptx) — 8 editable slides with standard fade transitions.
 
 Public-source missing-data preview only; no private property records or live telemetry.
+
+
+## Reproduction reference index
+
+Python requirements; data-dependent coverage pending.
+
+- Project-specific technical documentation: [Documentation/Industrial_SOP/GridPilot_AI_README_SOP.md](https://github.com/iamprince3/GridPilot-AI-Public/blob/25a0648282ea88e4f7395b204d03ce4027061d84/Documentation/Industrial_SOP/GridPilot_AI_README_SOP.md)
+- Tracked visual or source artifact: [docs/showcase/screenshots/public-preview-local.png](https://github.com/iamprince3/GridPilot-AI-Public/blob/25a0648282ea88e4f7395b204d03ce4027061d84/docs/showcase/screenshots/public-preview-local.png)
